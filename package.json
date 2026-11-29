@@ -1,6 +1,6 @@
 {
     "name": "@moscoso/models",
-    "version": "0.0.2",
+    "version": "0.1.0",
     "description": "Common Typescript interfaces and classes for models reused in all my games",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",
