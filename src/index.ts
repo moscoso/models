@@ -3,6 +3,7 @@ export * from './AppError/AppError';
 export * from './AppEvent/AppEvent';
 export * from './Command/Command';
 export * from './Constructor';
+export * from './Dealer';
 export * from './Deck/Deck';
 export * from './Precondition/Precondition';
 export * from './Queue/Queue';
